@@ -5,11 +5,11 @@
 class Replicator < Formula
   desc ""
   homepage ""
-  version "0.24.0"
+  version "0.25.0"
 
   on_macos do
-    url "https://github.com/pivotal-cf/replicator/releases/download/0.24.0/replicator-darwin.tar.gz"
-    sha256 "8e4c17fc4b307cd19efb959e110cae34043fca4307b140e8cc7cf0115c0c1082"
+    url "https://github.com/pivotal-cf/replicator/releases/download/0.25.0/replicator-darwin.tar.gz"
+    sha256 "203c1fdb2c02493077c6de8adc3db507f3a1ab1985c8f22a732c0966ba9b4b27"
 
     define_method(:install) do
       bin.install "replicator"
@@ -28,8 +28,8 @@ class Replicator < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pivotal-cf/replicator/releases/download/0.24.0/replicator-linux.tar.gz"
-      sha256 "61c82b4fc47c10b2de2c8b67f3a952754bbdd48c8fcdeedb8d91ad511e9feeff"
+      url "https://github.com/pivotal-cf/replicator/releases/download/0.25.0/replicator-linux.tar.gz"
+      sha256 "5c0a9ddb5500888a334c3c6e115273645fbdd2946d15dc650634e2c8f9e44875"
       define_method(:install) do
         bin.install "replicator"
       end
